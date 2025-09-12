@@ -5,7 +5,7 @@
 preview : [https://rusharena.com.br](https://rusharena.com.br/)
 
 
-This is a website I made with a LIELXD template for the skins. Ranks page Status page Connection with flags Servers widget  $36 Discord for contact: sagaz6230
+This is a website I made with a LIELXD template for the skins. Ranks page Status page Connection with flags Servers widget  $30 Discord for contact: sagaz6230
 
 VIP SKINS, VIP LOCK, DB INTERACTIONS
 
