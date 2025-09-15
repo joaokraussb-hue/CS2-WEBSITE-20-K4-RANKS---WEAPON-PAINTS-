@@ -1,6 +1,7 @@
-# CS2 WEBSITE PAGE ---WEAPON-PAINTS-
+CS2 WEBSITE ---WEAPON-PAINTS-
 
-![Screenshot_8](https://github.com/user-attachments/assets/1cf3821f-56dd-4b8b-b8cb-af6493810f95)
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ae5af8b6-218f-40c4-bd53-9de8dd7f5139" />
+
 
 preview : [https://rusharena.com.br](https://rusharena.com.br/)
 
